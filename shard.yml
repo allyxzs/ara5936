@@ -1,0 +1,10 @@
+name: ara5936
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Farm Machines & Tools Organizer — Record of machine hours and fuel (ARA 5936, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5936:
+    main: src/main.cr
